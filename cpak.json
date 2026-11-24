@@ -4,7 +4,7 @@
   "name": "Waterfox",
   "description": "Browse the web with a privacy-focused Firefox-based browser.",
   "version": "6.7.3",
-  "image": "ghcr.io/containerpak/waterfox@sha256:ee31207a30d487012e0a52464d007ee65d6e869f16903b056072a080d6e73b62",
+  "image": "ghcr.io/containerpak/waterfox@sha256:d60e62598427a3454303c5767d53c80bf896f26b4f777951c983dd0429ced657",
   "binaries": [
     "/usr/bin/waterfox"
   ],
